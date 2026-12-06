@@ -1,0 +1,5 @@
+# Sauvegardes de base de données : ne jamais les publier
+*.sql
+*.sql.gz
+backup.log
+cron.log
